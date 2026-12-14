@@ -2,6 +2,8 @@
 
 [![CI](https://github.com/benjaminsinger18-arch/bohnanza-sim/actions/workflows/ci.yml/badge.svg)](https://github.com/benjaminsinger18-arch/bohnanza-sim/actions/workflows/ci.yml) [![license](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
+**I've always been interested in game theory. This is my first attempt to simulate a complex game environment with different types of bots to figure out if there's an "optimal" way to play Bohnanza.**
+
 **Let a dozen bean farmers play thousands of games of [Bohnanza](https://boardgamegeek.com/boardgame/11/bohnanza), and find out which strategy actually wins.**
 
 Each bot is a small Python class with its own playstyle: one hoards, one trades aggressively, one targets whoever is leading. The simulator runs the full base game at 3, 4 and 5 players, enforces every rule, and gives you a leaderboard and an HTML dashboard.
